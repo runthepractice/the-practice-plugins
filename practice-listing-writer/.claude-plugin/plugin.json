@@ -1,0 +1,23 @@
+{
+  "name": "practice-listing-writer",
+  "displayName": "Listing Writer (Georgia)",
+  "version": "1.0.0",
+  "description": "Writes listing remarks from the agent's own facts, describes the property never the buyer, marks unverified facts, and checks its own draft for fair housing, NAR ethics, and Georgia advertising rules.",
+  "author": {
+    "name": "The Practice (Stoa LLC)",
+    "email": "jake@runthepractice.com",
+    "url": "https://runthepractice.com"
+  },
+  "homepage": "https://runthepractice.com",
+  "license": "LicenseRef-Stoa-Free-Use",
+  "keywords": [
+    "real estate",
+    "listing description",
+    "mls",
+    "georgia",
+    "fair housing"
+  ],
+  "supportUrl": "https://runthepractice.com",
+  "privacyPolicyUrl": "https://runthepractice.com/privacy",
+  "termsOfServiceUrl": "https://runthepractice.com/terms"
+}
