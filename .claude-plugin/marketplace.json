@@ -1,0 +1,39 @@
+{
+  "name": "the-practice",
+  "owner": {
+    "name": "The Practice (Stoa LLC)",
+    "email": "jake@runthepractice.com",
+    "url": "https://runthepractice.com"
+  },
+  "metadata": {
+    "description": "Free plugins from The Practice (runthepractice.com) for Georgia real estate agents and professionals who write.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "practice-agent-guardrails",
+      "source": "./practice-agent-guardrails",
+      "description": "Screens Georgia agents' marketing drafts against federal and Georgia fair housing law, Georgia license law and GREC advertising rules, and the NAR Code of Ethics, pulling the current source text each run. Flags with the rule cited."
+    },
+    {
+      "name": "practice-voice-check",
+      "source": "./practice-voice-check",
+      "description": "Points out the patterns that make a professional draft read as AI-generated, and why, without rewriting the writer's voice."
+    },
+    {
+      "name": "practice-the-record",
+      "source": "./practice-the-record",
+      "description": "Answers Atlanta housing market questions from The Record's monthly pages, cited to the page and date, with today's Freddie Mac rate on request."
+    },
+    {
+      "name": "practice-price-at-any-rate",
+      "source": "./practice-price-at-any-rate",
+      "description": "Monthly principal and interest at any rate, and the price that keeps the same payment as rates move, with Freddie Mac's latest weekly average."
+    },
+    {
+      "name": "practice-listing-writer",
+      "source": "./practice-listing-writer",
+      "description": "Writes listing remarks from the agent's own facts, describes the property never the buyer, marks unverified facts, and checks its own draft for fair housing, NAR ethics, and Georgia advertising rules."
+    }
+  ]
+}
