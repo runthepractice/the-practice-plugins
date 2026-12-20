@@ -1,0 +1,23 @@
+{
+  "name": "practice-the-record",
+  "displayName": "The Record: Atlanta Residential",
+  "version": "1.0.0",
+  "description": "Answers Atlanta housing market questions from The Record's monthly pages, cited to the page and date, with today's Freddie Mac rate on request.",
+  "author": {
+    "name": "The Practice (Stoa LLC)",
+    "email": "jake@runthepractice.com",
+    "url": "https://runthepractice.com"
+  },
+  "homepage": "https://runthepractice.com",
+  "license": "LicenseRef-Stoa-Free-Use",
+  "keywords": [
+    "real estate",
+    "atlanta",
+    "housing market",
+    "mortgage rates",
+    "market update"
+  ],
+  "supportUrl": "https://runthepractice.com",
+  "privacyPolicyUrl": "https://runthepractice.com/privacy",
+  "termsOfServiceUrl": "https://runthepractice.com/terms"
+}
