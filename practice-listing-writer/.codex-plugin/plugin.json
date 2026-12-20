@@ -1,0 +1,38 @@
+{
+  "name": "practice-listing-writer",
+  "version": "1.0.0",
+  "description": "Writes listing remarks from the agent's own facts, describes the property never the buyer, marks unverified facts, and checks its own draft for fair housing, NAR ethics, and Georgia advertising rules.",
+  "author": {
+    "name": "The Practice (Stoa LLC)",
+    "email": "jake@runthepractice.com",
+    "url": "https://runthepractice.com"
+  },
+  "homepage": "https://runthepractice.com",
+  "license": "LicenseRef-Stoa-Free-Use",
+  "keywords": [
+    "real estate",
+    "listing description",
+    "mls",
+    "georgia",
+    "fair housing"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Listing Writer (Georgia)",
+    "shortDescription": "Listing remarks, checked",
+    "longDescription": "Writes listing remarks and property marketing copy only from the facts the agent supplies, describes the property and never the buyer, marks unconfirmed facts for verification, keeps contact details out of MLS remarks, and checks its own draft against fair housing, the NAR Code of Ethics, and Georgia advertising rules before showing it.",
+    "developerName": "The Practice (Stoa LLC)",
+    "category": "Productivity",
+    "capabilities": [
+      "Two versions of listing remarks within the agent's length limit",
+      "Built only from facts the agent supplies",
+      "Self-check for fair housing, NAR ethics, and GREC advertising rules"
+    ],
+    "defaultPrompt": [
+      "Write MLS remarks for my new listing",
+      "Write a social post for my new listing"
+    ],
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
+  }
+}
