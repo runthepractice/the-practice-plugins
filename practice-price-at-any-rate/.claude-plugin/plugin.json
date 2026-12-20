@@ -1,0 +1,23 @@
+{
+  "name": "practice-price-at-any-rate",
+  "displayName": "Price at Any Rate",
+  "version": "1.0.0",
+  "description": "Monthly principal and interest at any rate, and the price that keeps the same payment as rates move, with Freddie Mac's latest weekly average.",
+  "author": {
+    "name": "The Practice (Stoa LLC)",
+    "email": "jake@runthepractice.com",
+    "url": "https://runthepractice.com"
+  },
+  "homepage": "https://runthepractice.com",
+  "license": "LicenseRef-Stoa-Free-Use",
+  "keywords": [
+    "real estate",
+    "mortgage",
+    "payment calculator",
+    "buying power",
+    "rates"
+  ],
+  "supportUrl": "https://runthepractice.com",
+  "privacyPolicyUrl": "https://runthepractice.com/privacy",
+  "termsOfServiceUrl": "https://runthepractice.com/terms"
+}
