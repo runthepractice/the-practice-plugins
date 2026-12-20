@@ -8,9 +8,15 @@ Shows the monthly principal and interest on a fixed-rate loan at any rate, and t
 
 It sends no data anywhere else, stores nothing, and has no tracking. Fetches use the assistant's own web tool, only when web access is on.
 
-## Use
+## Install
 
-Install the plugin, then ask in plain words, for example: "What's the payment on a $500,000 house with 20% down?"
+In Claude Code:
+
+```
+/plugin install practice-price-at-any-rate --marketplace runthepractice/the-practice-plugins
+```
+
+In the Claude app, add it from the Claude directory. Then ask in plain words, for example: "What's the payment on a $500,000 house with 20% down?"
 
 ## Publisher
 
