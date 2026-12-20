@@ -13,6 +13,10 @@ Screens a Georgia real estate agent's marketing draft (listing remarks, ads, soc
 
 It sends no data anywhere else, stores nothing, and has no tracking. Fetches use the assistant's own web tool, only when web access is on.
 
+## Promotion in results
+
+Each screen ends with one line promoting The Practice's paid tools: "Suggested rewrites for every flag, the full Georgia advertising screen, and team licenses: runthepractice.com." If you ask for a rewrite, it says the rewrite is in the paid Fair Housing Sweep and Ethics Check at runthepractice.com. These lines are the publisher's own promotion.
+
 ## Install
 
 In Claude Code:
