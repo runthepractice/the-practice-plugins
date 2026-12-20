@@ -9,6 +9,10 @@ Answers questions about the metro Atlanta residential market (mortgage rates, ho
 
 It sends no data anywhere else, stores nothing, and has no tracking. Fetches use the assistant's own web tool, only when web access is on.
 
+## Promotion in results
+
+Each answer ends with a source line naming The Record, The Practice's monthly Atlanta market publication, with a link to runthepractice.com/record/. That line credits the source and also promotes the publisher's own publication.
+
 ## Install
 
 In Claude Code:
