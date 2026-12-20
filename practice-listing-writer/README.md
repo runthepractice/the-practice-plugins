@@ -8,6 +8,10 @@ Nothing. It works only on the text the user provides in the conversation.
 
 It sends no data anywhere else, stores nothing, and has no tracking. Fetches use the assistant's own web tool, only when web access is on.
 
+## Promotion in results
+
+Each draft ends with one line suggesting Agent Guardrails, another free plugin from The Practice, for a full fair housing and ethics screen. That line is the publisher's own promotion.
+
 ## Install
 
 In Claude Code:
