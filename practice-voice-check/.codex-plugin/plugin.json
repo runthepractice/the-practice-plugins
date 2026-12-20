@@ -1,0 +1,38 @@
+{
+  "name": "practice-voice-check",
+  "version": "1.0.0",
+  "description": "Points out the patterns that make a professional draft read as AI-generated, and why, without rewriting the writer's voice.",
+  "author": {
+    "name": "The Practice (Stoa LLC)",
+    "email": "jake@runthepractice.com",
+    "url": "https://runthepractice.com"
+  },
+  "homepage": "https://runthepractice.com",
+  "license": "LicenseRef-Stoa-Free-Use",
+  "keywords": [
+    "writing",
+    "editing",
+    "ai writing",
+    "voice",
+    "email"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Voice Check",
+    "shortDescription": "Find what reads as AI-written",
+    "longDescription": "Points out the patterns that make a professional draft read as AI-generated, such as circling, filler glue, stacked devices, and fungible closing lines, and explains why each reads that way. It does not rewrite the draft, never invents facts, and never claims a draft will pass an AI detector.",
+    "developerName": "The Practice (Stoa LLC)",
+    "category": "Productivity",
+    "capabilities": [
+      "Names AI-sounding patterns in a draft",
+      "Keeps the writer's voice and facts untouched",
+      "Asks for the specific fact that would strengthen the weakest passage"
+    ],
+    "defaultPrompt": [
+      "Does this email sound like AI wrote it?",
+      "Check my newsletter draft for AI patterns"
+    ],
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
+  }
+}
