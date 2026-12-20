@@ -8,9 +8,15 @@ Nothing. It works only on the text the user provides in the conversation.
 
 It sends no data anywhere else, stores nothing, and has no tracking. Fetches use the assistant's own web tool, only when web access is on.
 
-## Use
+## Install
 
-Install the plugin, then ask in plain words, for example: "Write MLS remarks for my new listing"
+In Claude Code:
+
+```
+/plugin install practice-listing-writer --marketplace runthepractice/the-practice-plugins
+```
+
+In the Claude app, add it from the Claude directory. Then ask in plain words, for example: "Write MLS remarks for my new listing"
 
 ## Publisher
 
