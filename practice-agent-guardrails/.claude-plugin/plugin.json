@@ -1,0 +1,24 @@
+{
+  "name": "practice-agent-guardrails",
+  "displayName": "Agent Guardrails: Georgia, NAR Ethics, Fair Housing",
+  "version": "1.0.0",
+  "description": "Screens Georgia agents' marketing drafts against federal and Georgia fair housing law, Georgia license law and GREC advertising rules, and the NAR Code of Ethics, pulling the current source text each run. Flags with the rule cited.",
+  "author": {
+    "name": "The Practice (Stoa LLC)",
+    "email": "jake@runthepractice.com",
+    "url": "https://runthepractice.com"
+  },
+  "homepage": "https://runthepractice.com",
+  "license": "LicenseRef-Stoa-Free-Use",
+  "keywords": [
+    "real estate",
+    "fair housing",
+    "georgia",
+    "compliance",
+    "listing",
+    "advertising"
+  ],
+  "supportUrl": "https://runthepractice.com",
+  "privacyPolicyUrl": "https://runthepractice.com/privacy",
+  "termsOfServiceUrl": "https://runthepractice.com/terms"
+}
