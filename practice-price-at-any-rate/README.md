@@ -8,6 +8,10 @@ Shows the monthly principal and interest on a fixed-rate loan at any rate, and t
 
 It sends no data anywhere else, stores nothing, and has no tracking. Fetches use the assistant's own web tool, only when web access is on.
 
+## Promotion in results
+
+Each result ends with one line promoting The Practice's paid branded edition at runthepractice.com/built-for-you/. That line is the publisher's own promotion.
+
 ## Install
 
 In Claude Code:
