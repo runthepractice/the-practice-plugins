@@ -1,0 +1,40 @@
+{
+  "name": "practice-agent-guardrails",
+  "version": "1.0.0",
+  "description": "Screens Georgia agents' marketing drafts against federal and Georgia fair housing law, Georgia license law and GREC advertising rules, and the NAR Code of Ethics, pulling the current source text each run. Flags with the rule cited.",
+  "author": {
+    "name": "The Practice (Stoa LLC)",
+    "email": "jake@runthepractice.com",
+    "url": "https://runthepractice.com"
+  },
+  "homepage": "https://runthepractice.com",
+  "license": "LicenseRef-Stoa-Free-Use",
+  "keywords": [
+    "real estate",
+    "fair housing",
+    "georgia",
+    "compliance",
+    "listing",
+    "advertising"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agent Guardrails (Georgia)",
+    "shortDescription": "Fair housing and ethics flags",
+    "longDescription": "Screens a Georgia real estate agent's marketing draft (listing remarks, ads, social posts, flyers, video scripts, client emails, market updates) against federal fair housing law, the Georgia Fair Housing Law, Georgia license law and GREC advertising rules, and the NAR Code of Ethics. It asks up to four short questions, flags each problem with the rule it rests on, and never declares a draft compliant. The free edition flags; it does not rewrite.",
+    "developerName": "The Practice (Stoa LLC)",
+    "category": "Productivity",
+    "capabilities": [
+      "Flags fair housing issues in real estate marketing copy",
+      "Flags Georgia license law and GREC advertising issues",
+      "Flags NAR Code of Ethics issues for members",
+      "Cites each rule with the date the source text was pulled"
+    ],
+    "defaultPrompt": [
+      "Check my listing remarks for fair housing issues",
+      "Can I post this social caption about my new listing?"
+    ],
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
+  }
+}
