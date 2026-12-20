@@ -9,9 +9,15 @@ Answers questions about the metro Atlanta residential market (mortgage rates, ho
 
 It sends no data anywhere else, stores nothing, and has no tracking. Fetches use the assistant's own web tool, only when web access is on.
 
-## Use
+## Install
 
-Install the plugin, then ask in plain words, for example: "How was the Atlanta housing market last month?"
+In Claude Code:
+
+```
+/plugin install practice-the-record --marketplace runthepractice/the-practice-plugins
+```
+
+In the Claude app, add it from the Claude directory. Then ask in plain words, for example: "How was the Atlanta housing market last month?"
 
 ## Publisher
 
