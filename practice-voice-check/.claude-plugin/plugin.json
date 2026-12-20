@@ -1,0 +1,23 @@
+{
+  "name": "practice-voice-check",
+  "displayName": "Voice Check",
+  "version": "1.0.0",
+  "description": "Points out the patterns that make a professional draft read as AI-generated, and why, without rewriting the writer's voice.",
+  "author": {
+    "name": "The Practice (Stoa LLC)",
+    "email": "jake@runthepractice.com",
+    "url": "https://runthepractice.com"
+  },
+  "homepage": "https://runthepractice.com",
+  "license": "LicenseRef-Stoa-Free-Use",
+  "keywords": [
+    "writing",
+    "editing",
+    "ai writing",
+    "voice",
+    "email"
+  ],
+  "supportUrl": "https://runthepractice.com",
+  "privacyPolicyUrl": "https://runthepractice.com/privacy",
+  "termsOfServiceUrl": "https://runthepractice.com/terms"
+}
