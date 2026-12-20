@@ -13,9 +13,15 @@ Screens a Georgia real estate agent's marketing draft (listing remarks, ads, soc
 
 It sends no data anywhere else, stores nothing, and has no tracking. Fetches use the assistant's own web tool, only when web access is on.
 
-## Use
+## Install
 
-Install the plugin, then ask in plain words, for example: "Check my listing remarks for fair housing issues"
+In Claude Code:
+
+```
+/plugin install practice-agent-guardrails --marketplace runthepractice/the-practice-plugins
+```
+
+In the Claude app, add it from the Claude directory. Then ask in plain words, for example: "Check my listing remarks for fair housing issues"
 
 ## Publisher
 
