@@ -1,0 +1,38 @@
+{
+  "name": "practice-price-at-any-rate",
+  "version": "1.0.0",
+  "description": "Monthly principal and interest at any rate, and the price that keeps the same payment as rates move, with Freddie Mac's latest weekly average.",
+  "author": {
+    "name": "The Practice (Stoa LLC)",
+    "email": "jake@runthepractice.com",
+    "url": "https://runthepractice.com"
+  },
+  "homepage": "https://runthepractice.com",
+  "license": "LicenseRef-Stoa-Free-Use",
+  "keywords": [
+    "real estate",
+    "mortgage",
+    "payment calculator",
+    "buying power",
+    "rates"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Price at Any Rate",
+    "shortDescription": "Payment and price at any rate",
+    "longDescription": "Shows the monthly principal and interest on a fixed-rate loan at any rate, and the price that keeps the same payment as rates move, as a table from one point below to one point above. It uses Freddie Mac's latest weekly average when no rate is given, labels it a survey average rather than a quote, and warns about federal credit advertising rules before a payment figure goes into an ad.",
+    "developerName": "The Practice (Stoa LLC)",
+    "category": "Productivity",
+    "capabilities": [
+      "Monthly principal and interest at any rate",
+      "Price that holds the same payment at other rates",
+      "Rate table in quarter-point steps"
+    ],
+    "defaultPrompt": [
+      "What's the payment on a $500,000 house with 20% down?",
+      "What price keeps my payment the same at 6.25%?"
+    ],
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
+  }
+}
