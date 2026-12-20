@@ -1,0 +1,38 @@
+{
+  "name": "practice-the-record",
+  "version": "1.0.0",
+  "description": "Answers Atlanta housing market questions from The Record's monthly pages, cited to the page and date, with today's Freddie Mac rate on request.",
+  "author": {
+    "name": "The Practice (Stoa LLC)",
+    "email": "jake@runthepractice.com",
+    "url": "https://runthepractice.com"
+  },
+  "homepage": "https://runthepractice.com",
+  "license": "LicenseRef-Stoa-Free-Use",
+  "keywords": [
+    "real estate",
+    "atlanta",
+    "housing market",
+    "mortgage rates",
+    "market update"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "The Record: Atlanta",
+    "shortDescription": "Atlanta housing market facts",
+    "longDescription": "Answers questions about the metro Atlanta residential market (mortgage rates, home values, inventory, months of supply, the month's market story) from The Record, The Practice's monthly market pages, cited to the page and its compile date. It does not forecast and does not describe areas by who lives there.",
+    "developerName": "The Practice (Stoa LLC)",
+    "category": "Productivity",
+    "capabilities": [
+      "Atlanta market figures cited to The Record's monthly pages",
+      "Today's Freddie Mac weekly rate on request",
+      "No forecasts and no neighborhood demographics"
+    ],
+    "defaultPrompt": [
+      "How was the Atlanta housing market last month?",
+      "What are Atlanta inventory and months of supply doing?"
+    ],
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
+  }
+}
