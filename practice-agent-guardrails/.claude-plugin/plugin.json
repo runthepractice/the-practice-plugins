@@ -20,5 +20,6 @@
   ],
   "supportUrl": "https://runthepractice.com",
   "privacyPolicyUrl": "https://runthepractice.com/privacy",
-  "termsOfServiceUrl": "https://runthepractice.com/terms"
+  "termsOfServiceUrl": "https://runthepractice.com/terms",
+  "icon": ".claude-plugin/icon.png"
 }
